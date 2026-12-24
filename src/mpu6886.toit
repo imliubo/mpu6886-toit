@@ -155,4 +155,4 @@ class Driver:
   Reads the temperature.
   */
   temperature -> float:
-    return (((reg_.read_u16_be TEMP_OUT_H_) / TEMP_SO_) + TEMP_OFFSET_)
+    return (((reg_.read_i16_be TEMP_OUT_H_) / TEMP_SO_) + TEMP_OFFSET_)
